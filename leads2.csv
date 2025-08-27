@@ -1,0 +1,101 @@
+ProjectID,ClientName,PropertyType,StartDate,PlannedEndDate,CurrentStage,StageCompleted (%),LastUpdated,SiteLocation
+PR001,Anjali Tan,Condo,8/1/2025,8/15/2025,3,50%,8/20/2025,Jurong East
+PR002,Lim Wei,HDB,7/10/2025,8/18/2025,5,80%,8/22/2025,Tampines
+PR003,Ravi Kumar,Landed,8/5/2025,9/10/2025,2,25%,8/26/2025,Orchard
+PR004,Priya Verma,Condo,8/7/2025,9/5/2025,3,40%,8/26/2025,Punggol
+PR005,Muhammad Firdaus,HDB,7/15/2025,8/16/2025,4,70%,8/18/2025,Choa Chu Kang
+PR006,Deepa Nair,Landed,8/3/2025,9/18/2025,2,30%,8/26/2025,Hougang
+PR007,Jason Lee,Condo,7/28/2025,9/10/2025,4,65%,8/25/2025,Bukit Timah
+PR008,Sneha Mehta,HDB,8/1/2025,9/12/2025,3,50%,8/26/2025,Clementi
+PR009,Tan Wei Ling,Condo,7/20/2025,9/1/2025,5,90%,8/24/2025,Toa Payoh
+PR010,Rakesh Gupta,Landed,8/10/2025,9/25/2025,2,20%,8/26/2025,Serangoon
+PR011,Grace Ng,HDB,7/30/2025,9/10/2025,4,70%,8/25/2025,Sengkang
+PR012,Shruti Raj,Condo,8/5/2025,9/15/2025,3,45%,8/26/2025,Queenstown
+PR013,Marcus Tan,Landed,7/25/2025,9/5/2025,5,85%,8/24/2025,Bedok
+PR014,Kiran Joshi,HDB,8/3/2025,9/17/2025,3,55%,8/26/2025,Bukit Panjang
+PR015,Alvin Koh,Condo,8/1/2025,9/20/2025,2,35%,8/25/2025,Pasir Ris
+PR016,Neha Aggarwal,HDB,7/29/2025,9/10/2025,4,75%,8/24/2025,Tiong Bahru
+PR017,Sean Goh,Landed,8/4/2025,9/12/2025,2,25%,8/26/2025,Yishun
+PR018,Isha Jain,Condo,8/6/2025,9/18/2025,3,40%,8/25/2025,Woodlands
+PR019,Melissa Ho,HDB,7/22/2025,9/1/2025,5,85%,8/24/2025,Boon Lay
+PR020,Amit Roy,Landed,8/7/2025,9/22/2025,3,50%,8/26/2025,Eunos
+PR021,Chong Li,Condo,8/2/2025,9/17/2025,2,30%,8/25/2025,Mountbatten
+PR022,Rekha Pillai,HDB,7/28/2025,9/9/2025,4,70%,8/24/2025,Pasir Ris
+PR023,Benjamin Yeo,Landed,8/8/2025,9/23/2025,3,45%,8/26/2025,Tanjong Rhu
+PR024,Sunita Sharma,Condo,8/5/2025,9/20/2025,3,55%,8/26/2025,Marine Parade
+PR025,Joshua Lim,HDB,7/30/2025,9/10/2025,5,90%,8/24/2025,Yew Tee
+PR026,Tanvi Kapoor,Landed,8/4/2025,9/15/2025,2,25%,8/26/2025,Bishan
+PR027,Clarence Ong,Condo,7/27/2025,9/7/2025,4,65%,8/25/2025,Ang Mo Kio
+PR028,Rajesh Iyer,HDB,7/31/2025,9/11/2025,3,50%,8/24/2025,Simei
+PR029,Jane Ng,Landed,8/1/2025,9/12/2025,2,30%,8/26/2025,Redhill
+PR030,Varun Singh,Condo,8/3/2025,9/18/2025,3,60%,8/26/2025,Kallang
+PR031,Aishwarya Rao,HDB,8/2/2025,9/13/2025,3,45%,8/25/2025,Telok Blangah
+PR032,Nurul Aini,Landed,8/7/2025,9/19/2025,2,25%,8/26/2025,Bedok Reservoir
+PR033,Manoj Sharma,Condo,7/30/2025,9/15/2025,3,50%,8/25/2025,MacPherson
+PR034,Elvin Teo,HDB,7/28/2025,9/5/2025,4,75%,8/24/2025,Hillview
+PR035,Meera Nair,Landed,8/6/2025,9/21/2025,2,30%,8/26/2025,Kovan
+PR036,Yan Hao,Condo,7/25/2025,9/10/2025,4,60%,8/25/2025,Jalan Besar
+PR037,Shalini Krishnan,HDB,7/26/2025,9/6/2025,3,50%,8/24/2025,Lakeside
+PR038,Matthew Yip,Landed,8/2/2025,9/14/2025,2,20%,8/26/2025,Farrer Park
+PR039,Sahil Kapoor,Condo,8/1/2025,9/13/2025,3,55%,8/25/2025,Sembawang
+PR040,Jacqueline Lee,HDB,7/30/2025,9/12/2025,4,70%,8/24/2025,Bukit Batok
+PR041,Kavya Menon,Landed,8/5/2025,9/16/2025,3,45%,8/26/2025,Upper Thomson
+PR042,Adrian Wong,Condo,7/29/2025,9/10/2025,4,65%,8/25/2025,Dhoby Ghaut
+PR043,Tanisha Gupta,HDB,8/4/2025,9/15/2025,3,50%,8/26/2025,Braddell
+PR044,Leonard Tan,Landed,8/3/2025,9/17/2025,2,35%,8/25/2025,City Hall
+PR045,Siddharth Rao,Condo,8/6/2025,9/20/2025,3,60%,8/26/2025,Paya Lebar
+PR046,Gina Tan,HDB,7/27/2025,9/7/2025,4,70%,8/24/2025,Jurong West
+PR047,Sarita Devi,Landed,8/7/2025,9/21/2025,2,30%,8/26/2025,Buona Vista
+PR048,Timothy Goh,Condo,8/2/2025,9/15/2025,3,50%,8/25/2025,Holland Village
+PR049,Komal Batra,HDB,7/31/2025,9/12/2025,3,45%,8/26/2025,Bukit Merah
+PR050,Zhi Wei,Landed,8/1/2025,9/18/2025,2,20%,8/26/2025,Novena
+PR051,Arjun Mehta,Condo,8/3/2025,9/16/2025,3,50%,8/26/2025,Pasir Panjang
+PR052,Elaine Tan,HDB,7/29/2025,9/8/2025,4,70%,8/24/2025,Tampines
+PR053,Vikram Sinha,Landed,8/5/2025,9/19/2025,2,30%,8/26/2025,Tanjong Pagar
+PR054,Felicia Wong,Condo,8/1/2025,9/14/2025,3,55%,8/25/2025,Kovan
+PR055,Nikita Shah,HDB,7/31/2025,9/10/2025,4,65%,8/24/2025,Hougang
+PR056,Darren Yeo,Landed,8/6/2025,9/20/2025,2,25%,8/26/2025,Mountbatten
+PR057,Sweta Tripathi,Condo,8/4/2025,9/17/2025,3,50%,8/25/2025,Sembawang
+PR058,Chris Goh,HDB,7/28/2025,9/6/2025,4,75%,8/24/2025,Jurong East
+PR059,Mohit Rawat,Landed,8/7/2025,9/21/2025,2,20%,8/26/2025,Redhill
+PR060,Brenda Tan,Condo,8/3/2025,9/18/2025,3,60%,8/25/2025,Yishun
+PR061,Irfan Khan,HDB,7/30/2025,9/9/2025,4,70%,8/24/2025,Bukit Panjang
+PR062,Celine Lee,Landed,8/5/2025,9/15/2025,2,30%,8/26/2025,Kallang
+PR063,Rajni Patel,Condo,8/2/2025,9/16/2025,3,55%,8/26/2025,Changi
+PR064,Gerald Ong,HDB,7/27/2025,9/8/2025,4,80%,8/24/2025,Boon Lay
+PR065,Karan Bhatia,Landed,8/1/2025,9/17/2025,2,35%,8/26/2025,Serangoon
+PR066,Eunice Chan,Condo,8/4/2025,9/19/2025,3,50%,8/25/2025,MacPherson
+PR067,Sachin Desai,HDB,7/29/2025,9/7/2025,4,60%,8/24/2025,Toa Payoh
+PR068,Jonathan Low,Landed,8/6/2025,9/20/2025,2,30%,8/26/2025,Telok Blangah
+PR069,Parul Mishra,Condo,8/3/2025,9/15/2025,3,45%,8/25/2025,Punggol
+PR070,Terence Lim,HDB,7/28/2025,9/9/2025,4,75%,8/24/2025,Queenstown
+PR071,Anita Yadav,Landed,8/5/2025,9/18/2025,2,25%,8/26/2025,Ang Mo Kio
+PR072,Angela Tan,Condo,8/2/2025,9/13/2025,3,60%,8/25/2025,Jalan Besar
+PR073,Gaurav Saxena,HDB,7/30/2025,9/10/2025,4,65%,8/24/2025,Hillview
+PR074,Eric Tan,Landed,8/6/2025,9/21/2025,2,30%,8/26/2025,Choa Chu Kang
+PR075,Poonam Rani,Condo,8/1/2025,9/14/2025,3,50%,8/25/2025,Pasir Ris
+PR076,Alfred Toh,HDB,7/29/2025,9/8/2025,4,70%,8/24/2025,Yew Tee
+PR077,Sameer Kapoor,Landed,8/3/2025,9/15/2025,2,25%,8/26/2025,Simei
+PR078,Daphne Ng,Condo,8/5/2025,9/19/2025,3,55%,8/25/2025,Bukit Batok
+PR079,Ritika Jain,HDB,7/31/2025,9/11/2025,4,70%,8/24/2025,Upper Thomson
+PR080,Kelvin Tan,Landed,8/7/2025,9/20/2025,2,30%,8/26/2025,Braddell
+PR081,Rohit Vyas,Condo,8/4/2025,9/16/2025,3,45%,8/25/2025,Mountbatten
+PR082,May Lee,HDB,7/28/2025,9/9/2025,4,75%,8/24/2025,Bishan
+PR083,Anil Bansal,Landed,8/2/2025,9/17/2025,2,20%,8/26/2025,Eunos
+PR084,Natasha Tan,Condo,8/6/2025,9/20/2025,3,60%,8/25/2025,Marine Parade
+PR085,Rina Sethi,HDB,7/30/2025,9/10/2025,4,70%,8/24/2025,Kaki Bukit
+PR086,Leon Goh,Landed,8/1/2025,9/18/2025,2,35%,8/26/2025,Dhoby Ghaut
+PR087,Tanmay Deshmukh,Condo,8/3/2025,9/15/2025,3,50%,8/25/2025,Paya Lebar
+PR088,Claire Sim,HDB,7/29/2025,9/9/2025,4,70%,8/24/2025,Clementi
+PR089,Neeraj Yadav,Landed,8/5/2025,9/19/2025,2,25%,8/26/2025,Jurong West
+PR090,Angeline Chua,Condo,8/2/2025,9/14/2025,3,55%,8/25/2025,Tiong Bahru
+PR091,Ishita Das,HDB,7/28/2025,9/8/2025,4,65%,8/24/2025,Woodlands
+PR092,Calvin Chan,Landed,8/6/2025,9/20/2025,2,30%,8/26/2025,Pasir Panjang
+PR093,Mihir Sharma,Condo,8/1/2025,9/16/2025,3,60%,8/25/2025,Farrer Park
+PR094,Yvonne Lim,HDB,7/30/2025,9/11/2025,4,75%,8/24/2025,Sengkang
+PR095,Shreya Anand,Landed,8/3/2025,9/17/2025,2,35%,8/26/2025,Telok Blangah
+PR096,Daniel Teo,Condo,8/5/2025,9/19/2025,3,50%,8/25/2025,Hougang
+PR097,Pallavi Dutta,HDB,7/31/2025,9/10/2025,4,70%,8/24/2025,Orchard
+PR098,Hafiz Rahman,Landed,8/7/2025,9/21/2025,2,25%,8/26/2025,Queenstown
+PR099,Maya Kapoor,Condo,8/4/2025,9/16/2025,3,55%,8/25/2025,Ang Mo Kio
+PR100,Thomas Yeo,HDB,7/29/2025,9/9/2025,4,70%,8/24/2025,Simei
